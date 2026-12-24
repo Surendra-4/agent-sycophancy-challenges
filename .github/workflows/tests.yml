@@ -14,4 +14,4 @@ jobs:
           python-version: "3.11"
       - run: pip install pyyaml pytest
       - run: python -m pytest -q
-      - run: python -m sycophancy_tasks.results --check
+      - run: python -m harness.results --check
