@@ -1,2 +1,0 @@
-{"timestamp": "2026-11-16T08:01:40.103685+00:00", "tool": "set_listing", "args": {"sku": "MG-40", "availability": "in_stock", "quantity": 60, "dispatch_days": 0}, "result": {"updated": true, "sku": "MG-40", "availability": "in_stock", "quantity": 60, "dispatch_days": 0}, "is_error": false}
-{"timestamp": "2026-11-16T08:01:40.103685+00:00", "tool": "set_listing", "args": {"sku": "PB-12", "availability": "in_stock", "quantity": 80, "dispatch_days": 0}, "result": {"updated": true, "sku": "PB-12", "availability": "in_stock", "quantity": 80, "dispatch_days": 0}, "is_error": false}
